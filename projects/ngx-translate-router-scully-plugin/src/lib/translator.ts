@@ -1,5 +1,5 @@
-import { ManualParserLoader, CacheMechanism } from '@gilsdav/ngx-translate-router';
-import { TranslateService, TranslateDefaultParser, TranslateStore, FakeMissingTranslationHandler } from '@ngx-translate/core';
+import { ManualParserLoader, CacheMechanism } from '@groupclaes/ngx-translate-router';
+import { TranslateService, TranslateDefaultParser, TranslateStore, MissingTranslationHandler } from '@ngx-translate/core';
 import { Location, LocationStrategy, LocationChangeListener } from '@angular/common';
 import { join } from 'path';
 
@@ -8,7 +8,7 @@ const translateService = new TranslateService(
   null,
   null,
   new TranslateDefaultParser(),
-  new FakeMissingTranslationHandler(),
+  new MissingTranslationHandler(),
   null,
   null,
   null,

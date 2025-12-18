@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 
-import { LocalizeRouterService } from '@gilsdav/ngx-translate-router';
+import { LocalizeRouterService } from '@groupclaes/ngx-translate-router';
 import { TranslateModule } from '@ngx-translate/core';
 
 @Component({

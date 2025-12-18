@@ -17,19 +17,19 @@
       "dom"
     ],
     "paths": {
-      "@gilsdav/ngx-translate-router": [
+      "@groupclaes/ngx-translate-router": [
         "dist/ngx-translate-router"
       ],
-      "@gilsdav/ngx-translate-router/*": [
+      "@groupclaes/ngx-translate-router/*": [
         "dist/ngx-translate-router/*"
       ],
-      "@gilsdav/ngx-translate-router-http-loader": [
+      "@groupclaes/ngx-translate-router-http-loader": [
         "dist/ngx-translate-router-http-loader"
       ],
-      "@gilsdav/ngx-translate-router-http-loader/*": [
+      "@groupclaes/ngx-translate-router-http-loader/*": [
         "dist/ngx-translate-router-http-loader/*"
       ],
-      "@gilsdav/ngx-translate-router-scully-plugin": [
+      "@groupclaes/ngx-translate-router-scully-plugin": [
         "dist/ngx-translate-router-scully-plugin/ngx-translate-router-scully-plugin",
         "dist/ngx-translate-router-scully-plugin"
       ]

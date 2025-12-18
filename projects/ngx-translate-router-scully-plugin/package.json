@@ -1,17 +1,33 @@
 {
-  "name": "@gilsdav/ngx-translate-router-scully-plugin",
+  "name": "@groupclaes/ngx-translate-router-scully-plugin",
   "version": "0.0.2",
-  "homepage": "https://github.com/gilsdav/ngx-translate-router/tree/master/projects/ngx-translate-router-scully-plugin#readme",
+  "homepage": "https://github.com/groupclaes/ngx-translate-router/tree/master/projects/ngx-translate-router-scully-plugin#readme",
+  "repository": {
+    "url": "https://github.com/groupclaes/ngx-translate-router",
+    "directory": "projects/ngx-translate-router-scully-plugin"
+  },
   "license" : "MIT",
   "author": {
-    "name": "David Gilson",
-    "email": "davgilson@live.fr",
-    "url": "https://github.com/gilsdav"
+    "name": "Group Claes NV",
+    "email": "it@groupclaes.be",
+    "url": "https://github.com/groupclaes/"
   },
+  "maintainers": [
+    {
+      "url": "https://github.com/ohsooolucky",
+      "name": "Thibaut Nijs",
+      "email": "it@groupclaes.be"
+    },
+    {
+      "url": "https://github.com/JamieVangeysel",
+      "name": "Jamie Vangeysel",
+      "email": "it@groupclaes.be"
+    }
+  ],
   "peerDependencies": {
     "@angular/common": ">=16.2.12",
-    "@ngx-translate/core": ">=16.2.12",
-    "@gilsdav/ngx-translate-router": ">=7.1.0",
+    "@ngx-translate/core": ">=17.0.0",
+    "@groupclaes/ngx-translate-router": ">=8.0.0",
     "@scullyio/scully": ">=0.0.102"
   },
   "dependencies": {

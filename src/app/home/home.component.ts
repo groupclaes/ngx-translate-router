@@ -1,6 +1,6 @@
 import { Component, OnInit, OnDestroy } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
-import { LocalizeRouterPipe } from '@gilsdav/ngx-translate-router';
+import { LocalizeRouterPipe } from '@groupclaes/ngx-translate-router';
 import { RouterLink, RouterOutlet } from '@angular/router';
 
 @Component({

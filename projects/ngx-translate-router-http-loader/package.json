@@ -1,18 +1,34 @@
 {
-  "name": "@gilsdav/ngx-translate-router-http-loader",
+  "name": "@groupclaes/ngx-translate-router-http-loader",
   "version": "3.0.0",
-  "homepage": "https://github.com/gilsdav/ngx-translate-router#readme",
+  "homepage": "https://github.com/groupclaes/ngx-translate-router#readme",
+  "repository": {
+    "url": "https://github.com/groupclaes/ngx-translate-router",
+    "directory": "projects/ngx-translate-router-http-loader"
+  },
   "license" : "MIT",
   "author": {
-    "name": "David Gilson",
-    "email": "davgilson@live.fr",
-    "url": "https://github.com/gilsdav"
+    "name": "Group Claes NV",
+    "email": "it@groupclaes.be",
+    "url": "https://github.com/groupclaes/"
   },
+  "maintainers": [
+    {
+      "url": "https://github.com/ohsooolucky",
+      "name": "Thibaut Nijs",
+      "email": "it@groupclaes.be"
+    },
+    {
+      "url": "https://github.com/JamieVangeysel",
+      "name": "Jamie Vangeysel",
+      "email": "it@groupclaes.be"
+    }
+  ],
   "peerDependencies": {
-    "@gilsdav/ngx-translate-router": ">=7.1.0",
+    "@groupclaes/ngx-translate-router": ">=8.0.0",
     "@angular/common": ">=16.2.12",
     "@angular/core": ">=16.2.12",
     "@angular/router": ">=16.2.12",
-    "@ngx-translate/core": ">=15.0.0"
+    "@ngx-translate/core": ">=17.0.0"
   }
 }

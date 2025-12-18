@@ -1,6 +1,6 @@
 import { Injector } from '@angular/core';
 
-import { LocalizeRouterService } from '@gilsdav/ngx-translate-router';
+import { LocalizeRouterService } from '@groupclaes/ngx-translate-router';
 import { firstValueFrom } from 'rxjs';
 import { filter, first, tap } from 'rxjs/operators';
 import { NavigationEnd, Router } from '@angular/router';

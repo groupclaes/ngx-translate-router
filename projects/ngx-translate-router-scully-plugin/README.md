@@ -7,7 +7,7 @@ This Scully plugin allow you to use NgxTranslateRouter into your Angular project
 ## Installation
 
 ```
-npm install --save @gilsdav/ngx-translate-router-scully-plugin
+npm install --save @groupclaes/ngx-translate-router-scully-plugin
 ```
 
 ## Usage
@@ -17,7 +17,7 @@ npm install --save @gilsdav/ngx-translate-router-scully-plugin
 First, import the `registerNgxTranslateRouter` function into your Scully config file
 
 ```ts
-import { registerNgxTranslateRouter } from '@gilsdav/ngx-translate-router-scully-plugin';
+import { registerNgxTranslateRouter } from '@groupclaes/ngx-translate-router-scully-plugin';
 ```
 
 Now register the plugin by calling this function giving your different language files
