@@ -29,9 +29,10 @@ export class LocalizeRouterHttpLoader extends LocalizeParser {
     location: Location,
     settings: LocalizeRouterSettings,
     private http: HttpClient,
-    private path: string = 'assets/locales.json'
+    private path: string = 'assets/locales.json',
+    platformId: any,
   ) {
-    super(translate, location, settings);
+    super(translate, location, settings, platformId);
   }
 
   /**
@@ -46,7 +47,7 @@ export class LocalizeRouterHttpLoader extends LocalizeParser {
         this.locales = data.locales;
         this.prefix = data.prefix || '';
         this.escapePrefix = data.escapePrefix || '';
-        this.init(routes).then(resolve);
+        super.init(routes).then(resolve);
       });
     });
 
